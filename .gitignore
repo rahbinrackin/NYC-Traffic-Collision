@@ -1,0 +1,56 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+############################
+# Operating System
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# IDE / Editor
+############################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Project-specific
+############################
+# Large dataset file
+Motor_Vehicle_Collisions_Crashes.csv
+
+# Spark outputs
+spark_pipeline/output/
+*.parquet
+
+# Model artifacts (if you save models)
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
