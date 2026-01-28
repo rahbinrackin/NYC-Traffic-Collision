@@ -42,10 +42,6 @@ Thumbs.db
 # Large dataset file
 Motor_Vehicle_Collisions_Crashes.csv
 
-# Spark outputs
-spark_pipeline/output/
-*.parquet
-
 # Model artifacts (if you save models)
 *.pkl
 *.joblib
